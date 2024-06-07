@@ -1,0 +1,3 @@
+# Tests
+
+Dans le cadre du développement de notre API avec FastAPI, nous avons réalisés des tests pour la validation de notre système. Nos tests incluent des vérifications unitaires pour chaque fonction critique, telles que la création de snapshots du tableau Kanban via `crud.py`, assurant ainsi que chaque fonctionnalité opère correctement avec divers scénarios d'entrée. En parallèle, les tests d'intégration ont été utilisés pour évaluer le comportement global de l'API, en s'assurant que les requêtes POST pour les snapshots et les requêtes GET pour les métriques des demandes de tirage interagissent correctement avec notre base de données et produisent des réponses valides conformes aux spécifications des modèles Pydantic.
