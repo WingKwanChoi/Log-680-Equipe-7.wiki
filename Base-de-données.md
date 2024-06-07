@@ -1,0 +1,3 @@
+# Base de données
+
+Dans notre application, SQLAlchemy associé à FastAPI facilite la gestion efficace des données avec des modèles tels que `KanbanSnapshot` pour enregistrer des snapshots du tableau Kanban et `PullRequestMetrics` pour stocker des métriques critiques des demandes de tirage. Les fonctions CRUD dans `crud.py` permettent de créer de nouveaux snapshots du tableau Kanban et de récupérer des données de manière sécurisée grâce à `SessionLocal`, assurant une intégrité et une accessibilité continues des données. Cette architecture sert d'analyse et d'amélioration des processus de développement, en offrant une base solide pour la gestion et l'interprétation des métriques essentielles à notre efficacité opérationnelle.
